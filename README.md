@@ -1,7 +1,4 @@
-# cafe_inventory
-
 What did you predict for Warmup.java, and what did it actually print? Explain the lines that surprised you.
-
 My prediction:
 7 5.0 0
 Two
