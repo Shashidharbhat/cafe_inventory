@@ -79,11 +79,6 @@ public class Main {
                     System.out.print("Quantity to add: ");
                     int extra = sc.nextInt();
                     sc.nextLine();
-                    System.out.print("Product number: ");
-                    int num = sc.nextInt();
-                    System.out.print("Quantity to add: ");
-                    int extra = sc.nextInt();
-                    sc.nextLine();
 
                     if (num < 1 || num > count || extra <= 0) {
                         System.out.println("Error: Invalid product number or quantity must be greater than 0.");
