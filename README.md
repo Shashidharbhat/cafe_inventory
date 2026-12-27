@@ -12,7 +12,7 @@ Three
 Surprising was -126, when I googled that is the representation of overflow.
 
 **2. What is the difference between the static variable totalProducts and the instance variable name?
-static variable has the scope restricted to inside the class Product, i.e we can access or modify from outside but instance variable name is not like we can modify and assign from the outside class.
+A `static` variable like `totalProducts` belongs to the `Product` class itself, meaning only one shared copy exists in memory across the entire program to count all created objects. In contrast, `name` is an instance variable, so every individual `Product` object gets its own separate copy of `name` in memory.
 
 **3. What does the copy constructor do, and why does changing p2.name not change p1.name?
 Copy constructor will create an copy object of the same class pointing to other memory space hence changing p2.name wont change p1.name
